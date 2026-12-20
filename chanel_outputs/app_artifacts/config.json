@@ -1,0 +1,19 @@
+{
+  "img_methods": [
+    "clip",
+    "resnet50",
+    "efficientnet_b0",
+    "resnet50_ft"
+  ],
+  "txt_methods": [
+    "tfidf",
+    "minilm_multi",
+    "clip_text"
+  ],
+  "default_img": "clip",
+  "default_txt": "tfidf",
+  "alpha": 0.9,
+  "n_classes": 16,
+  "clip_id": "openai/clip-vit-base-patch32",
+  "minilm_id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+}

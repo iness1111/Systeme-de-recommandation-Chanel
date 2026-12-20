@@ -1,0 +1,11 @@
+,famille,intra,inter,écart,sep,silhouette,p@5,p@5 (toutes images réelles)
+clip,DL – pré-entraîné,0.8,0.646,0.154,1.596,0.254,0.734,0.824
+resnet50_ft,DL – fine-tuné,0.501,0.191,0.311,2.088,0.259,0.733,
+resnet50,DL – pré-entraîné,0.537,0.171,0.366,2.126,0.268,0.723,0.798
+efficientnet_b0,DL – pré-entraîné,0.425,0.07,0.355,2.026,0.212,0.693,0.797
+lbp,Classique – texture,0.472,0.004,0.468,0.917,0.039,0.595,0.711
+cnn_scratch,DL – from scratch,0.906,0.486,0.42,1.61,0.114,0.573,
+hog,Classique – forme,0.198,-0.011,0.209,1.076,0.034,0.552,0.702
+gabor,Classique – texture,0.514,-0.032,0.546,1.096,-0.053,0.449,0.595
+orb_bovw,Classique – forme,0.237,-0.038,0.276,0.98,-0.041,0.426,0.542
+couleur_hsv,Classique – couleur,0.134,-0.019,0.152,0.693,-0.066,0.415,0.561
